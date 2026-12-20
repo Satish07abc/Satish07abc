@@ -45,9 +45,9 @@ I enjoy exploring data, finding meaningful insights, and creating interactive da
 
 ![Satish's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Satish07abc&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Satish07abc&layout=compact&theme=tokyonight)
+## 🌐 Top Languages
 
----
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Satish07abc&layout=compact&theme=tokyonight&langs_count=8&hide=Jupyter%20Notebook)
 
 ### 💡 Always Learning, Always Growing!
 
